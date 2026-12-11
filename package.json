@@ -14,7 +14,7 @@
 		"deps:check": "sh scripts/deps-check.sh"
 	},
 	"devDependencies": {
-		"@eslint/js": "^9.39.5",
+		"@eslint/js": "^10.0.1",
 		"eslint": "^10.16.0",
 		"globals": "^17.15.0",
 		"linkedom": "^0.18.15",
